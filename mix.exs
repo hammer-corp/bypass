@@ -30,10 +30,10 @@ defmodule Bypass.Mixfile do
   defp deps do
     [
       {:plug_cowboy, "~> 2.7.5"},
-      {:plug, "~> 1.18.1"},
+      {:plug, "~> 1.19.1"},
       {:ranch, "~> 2.2.0"},
       {:ex_doc, "> 0.0.0", only: :dev},
-      {:espec, "~> 1.9.2", only: [:dev, :test]},
+      {:espec, "~> 1.10.0", only: [:dev, :test]},
       {:mint, "~> 1.7.1", only: :test},
       {:dialyxir, "~> 1.4.7", only: [:dev], runtime: false}
     ]
