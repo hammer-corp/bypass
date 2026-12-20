@@ -31,7 +31,7 @@ defmodule Bypass.Mixfile do
     [
       {:plug_cowboy, "~> 2.9"},
       {:plug, "~> 1.20"},
-      {:ranch, "~> 2.5.0"},
+      {:ranch, "~> 2.2"},
       {:ex_doc, "> 0.0.0", only: :dev},
       {:espec, "~> 1.10.0", only: [:dev, :test]},
       {:mint, "~> 1.12.1", only: :test},
